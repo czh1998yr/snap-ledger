@@ -1,0 +1,104 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# iOS signing secrets (never commit certificates or provisioning profiles)
+*.p12
+*.mobileprovision
+*.cer
+*.key
+*.csr
+ios/ExportOptions.plist
+*secrets*.txt
+
+# Local configuration, signing and distribution
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.pfx
+*.provisionprofile
+*.jks
+*.keystore
+*.ipa
+*.xcarchive/
+*.xcuserstate
+*.keychain-db
+__pycache__/
+
+# Private ledger files, sync snapshots and exports
+snap_ledger/
+HaiLedger/
+transactions.json
+categories.json
+payment_methods.json
+ai_config.json
+cloud_config.json
+sync_meta.json
+guide_progress.json
+merchant_rules.json
+recurring_rules.json
+assistant_sessions.json
+persona_portraits.json
+parser_hotfix.json
+last_screenshot_debug.json
+hai_ledger_sync.json
+case_*.json
+*.json.tmp
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.sqlite*
+*.db
+*.bak
+/private/
+/exports/
+/screenshots/

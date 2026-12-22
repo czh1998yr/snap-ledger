@@ -1,0 +1,35 @@
+{
+    "name": "海先生记账本",
+    "short_name": "海先生记账本",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#131C2E",
+    "theme_color": "#131C2E",
+    "description": "海先生记账本 - iOS 敲背面与通知自动弹窗记账，支持自建云端同步",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
